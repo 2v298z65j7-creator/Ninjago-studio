@@ -1,6 +1,6 @@
-// Ninjago Studio 11.0.1 service worker: offline after first load; HTML is network-first so updates arrive,
+// Ninjago Studio 12.0 service worker: offline after first load; HTML is network-first so updates arrive,
 // everything else cache-first. Old "ninja-ascensao-*" caches are removed on activation (rollback-safe).
-const CACHE = "ninja-ascensao-v11-0-1";
+const CACHE = "ninja-ascensao-v12-0";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting())));
 self.addEventListener("activate", (e) =>
